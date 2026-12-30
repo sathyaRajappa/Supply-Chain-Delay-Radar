@@ -1,0 +1,9 @@
+port_id,port_name,country,avg_waiting_days
+P01,Shanghai,China,2
+P02,Shenzhen,China,2
+P03,Chennai,India,2
+P04,Mumbai,India,3
+P05,Singapore,Singapore,1
+P06,Rotterdam,Netherlands,1
+P07,Jebel Ali,UAE,1
+P08,Los Angeles,USA,3

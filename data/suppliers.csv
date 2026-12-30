@@ -1,0 +1,31 @@
+supplier_id,supplier_name,country,rating,home_port
+S001,Supplier 01,China,4,P02
+S002,Supplier 02,India,5,P04
+S003,Supplier 03,China,5,P02
+S004,Supplier 04,China,3,P02
+S005,Supplier 05,china,2,P01
+S006,Supplier 06,IND ,5,P04
+S007,Supplier 07,China,5,P01
+S008,Supplier 08,UAE,5,P07
+S009,Supplier 09,Singapore,3,P05
+S010,Supplier 10,india,3,P03
+S011,Supplier 11,Netherlands,3,P06
+S012,Supplier 12,Netherlands,4,P06
+S013,Supplier 13,China,4,P02
+S014,Supplier 14,Singapore,5,P05
+S015,Supplier 15,USA,2,P08
+S016,Supplier 16,UAE,4,P07
+S017,Supplier 17,Netherlands,5,P06
+S018,Supplier 18,china,3,P02
+S019,Supplier 19,Singapore,3,P05
+S020,Supplier 20,China,3,P02
+S021,Supplier 21,Singapore,4,P05
+S022,Supplier 22,india,3,P03
+S023,Supplier 23,Singapore,5,P05
+S024,Supplier 24,China,3,P02
+S025,Supplier 25,India,2,P04
+S026,Supplier 26,United States,5,P08
+S027,Supplier 27,india,3,P04
+S028,Supplier 28,IND ,4,P04
+S029,Supplier 29,UAE,3,P07
+S030,Supplier 30,Netherlands,2,P06
